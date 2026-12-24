@@ -1,0 +1,4 @@
+# Built by Zed when installed as a dev extension
+/grammars/
+*.wasm
+node_modules/

@@ -1,0 +1,11 @@
+id = "renpy"
+name = "Ren'Py"
+description = "Syntax highlighting for Ren'Py script files (.rpy)."
+version = "0.1.0"
+schema_version = 1
+authors = ["Alan Hardman"]
+
+[grammars.renpy]
+repository = "file:///Users/alan/Projects/zed-renpy"
+rev = "HEAD"
+path = "tree-sitter-renpy"

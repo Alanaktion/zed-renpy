@@ -1,0 +1,5 @@
+(parentheses "(" @open ")" @close)
+(list "[" @open "]" @close)
+(braces "{" @open "}" @close)
+((string "\"" @open "\"" @close) (#set! rainbow.exclude))
+((string "'" @open "'" @close) (#set! rainbow.exclude))

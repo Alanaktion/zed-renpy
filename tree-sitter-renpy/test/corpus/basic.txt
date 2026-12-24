@@ -1,0 +1,138 @@
+==================
+Statements, blocks and embedded Python
+==================
+
+# comment
+define e = Character("Eileen", color="#c8ffc8")
+default persistent.seen["a"] = [
+    1,
+    2,
+]
+init offset = -1
+
+init -5 python in store:
+    def f(x):
+        s = """
+dedented inside string
+"""
+        return x
+  # low comment
+    y = 2
+
+screen say(who, what):
+    default x = 0
+    window:
+        id "window"
+        text what id "what"
+
+label start:
+    scene bg room
+    with fade
+    show eileen happy at left
+    e "Hello, [player['name']]! {b}Bold{/b} [[not] 100% \"q\""
+    $ points += 1  # note
+    menu:
+        "Go" if points > 0:
+            jump .local
+        "Stay":
+            python:
+                z = 1
+
+            return
+
+---
+
+(source_file
+  (comment)
+  (define_statement
+    (dotted_name
+      (identifier))
+    (python_code))
+  (define_statement
+    (dotted_name
+      (identifier)
+      (identifier))
+    (list
+      (string))
+    (python_code))
+  (statement
+    (identifier)
+    (identifier)
+    (operator)
+    (operator)
+    (number))
+  (python_statement
+    (number)
+    (identifier)
+    (identifier)
+    (python_code))
+  (statement
+    (identifier)
+    (identifier)
+    (parentheses
+      (identifier)
+      (identifier))
+    (block
+      (define_statement
+        (dotted_name
+          (identifier))
+        (python_code))
+      (statement
+        (identifier)
+        (block
+          (statement
+            (identifier)
+            (string))
+          (statement
+            (identifier)
+            (identifier)
+            (identifier)
+            (string))))))
+  (statement
+    (identifier)
+    (identifier)
+    (block
+      (statement
+        (identifier)
+        (identifier)
+        (identifier))
+      (statement
+        (identifier)
+        (identifier))
+      (statement
+        (identifier)
+        (identifier)
+        (identifier)
+        (identifier)
+        (identifier))
+      (statement
+        (identifier)
+        (string
+          (interpolation)
+          (text_tag)
+          (text_tag)
+          (escape_sequence)
+          (escape_sequence)
+          (escape_sequence)))
+      (python_line
+        (python_code))
+      (statement
+        (identifier)
+        (block
+          (statement
+            (string)
+            (identifier)
+            (identifier)
+            (operator)
+            (number)
+            (block
+              (statement
+                (identifier)
+                (identifier))))
+          (statement
+            (string)
+            (block
+              (python_statement
+                (python_code))
+              (statement
+                (identifier)))))))))
