@@ -4,8 +4,9 @@ description = "Syntax highlighting for Ren'Py script files (.rpy)."
 version = "0.1.0"
 schema_version = 1
 authors = ["Alan Hardman"]
+repository = "https://github.com/Alanaktion/zed-renpy"
 
 [grammars.renpy]
-repository = "file:///Users/alan/Projects/zed-renpy"
+repository = "https://github.com/Alanaktion/zed-renpy"
 rev = "9b09a656d490a059521ad33a3bbaddf47fcd56d8"
 path = "tree-sitter-renpy"
