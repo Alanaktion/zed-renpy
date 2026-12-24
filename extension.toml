@@ -7,5 +7,5 @@ authors = ["Alan Hardman"]
 
 [grammars.renpy]
 repository = "file:///Users/alan/Projects/zed-renpy"
-rev = "HEAD"
+rev = "9b09a656d490a059521ad33a3bbaddf47fcd56d8"
 path = "tree-sitter-renpy"
